@@ -1,0 +1,36 @@
+{
+  "name": "Shoplift",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "ecommerce",
+    "portfolio",
+    "frontend",
+    "vite",
+    "tailwind"
+  ],
+  "author": "Shoplift.",
+  "license": "MIT",
+  "description": "A modern e-commerce website built with React, Vite, and Tailwind CSS - Portfolio project by Shoplift.",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "lucide-react": "^0.548.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hot-toast": "^2.6.0",
+    "react-router-dom": "^7.9.4",
+    "vite": "^7.1.12"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  }
+}
